@@ -1,5 +1,3 @@
-Welcome to the IES-File-Creator wiki!
-
 Program features:  
 -operates goniophotometer and generates IESNA-formatted photometric file  
 -supports testing for Type B and Type C fixtures  
