@@ -1,4 +1,3 @@
-Program features:  
 -operates goniophotometer and generates IESNA-formatted photometric file  
 -supports testing for Type B and Type C fixtures  
 -several interval options for horizontal angles  
